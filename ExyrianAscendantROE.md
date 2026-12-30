@@ -36,12 +36,15 @@ Blatant disrespect toward members of Exyrian Ascendant or disregard for these ru
 * Fully automatic raycast weapons are not allowed at this time.
 
 ### Movement Enhancers
-* Jetpacks: **(Jetpacks are not permitted at Pereo at this time - this is a framework for future use)**
+* Difference between jetpacks and jump/boost packs:
+  - Jetpacks provide a sustained stretch of lift or travel tied to a fuel reserve.
+  - Jump/boost packs provide one short burst on a charge (or charges) that is/are not sustained over time.
+* Jetpacks: **NOT Permitted**
   - Cannot recharge while in the air.
   - Should only move the avatar a reasonable distance in any direction (the full width of a region is not considered reasonable).
-* Jump packs/ Boost packs: **Permitted**
-  - Keep your boostpack reasonable. It should be a BOOST pack, not a catapult-yourself-across-the-sim pack.
-  - If your own boostpack goes outside what we consider "reasonable", or you don't have one, we provide a copy for free use in the attacker spawn. You're welcome to grab one.
+* Jump packs/ Boost packs: **NOT Permitted**
+  - Keep your boost pack reasonable. It should be a BOOST pack, not a catapult-yourself-across-the-sim pack.
+  - If your own boost pack goes outside what we consider "reasonable", or you don't have one, we provide a copy for free use in the attacker spawn. You're welcome to grab one.
 * Grapple Hooks: **Permitted**
   - Ex's current grapple has a range of 32 meters and a cooldown of 4 seconds. It would be courteous to ensure that your grapples have similar constraints.
 * Sprints:
@@ -88,6 +91,10 @@ Blatant disrespect toward members of Exyrian Ascendant or disregard for these ru
 
 
 ### Changelog
+
+v1.8 29 DEC 2026
+- Jump and boost packs struck from allowed list; Exyrian's definition of the difference between jetpacks and jump/boost packs explained.
+- Probably more changes to come since new sim build.
 
 v1.7 20 JUL 2026
 - Removed Aria Thexios from list of group leadership.
